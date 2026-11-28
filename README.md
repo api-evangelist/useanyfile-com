@@ -1,4 +1,4 @@
-# useanyfile-com
+# AnyFile
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-useanyfile-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://useanyfile.com/
+AnyFile provides a simple file sharing and request service, allowing users to upload files, generate share links, and collect file submissions without requiring recipient accounts. The platform offers tiered plans with varying storage, transfer limits, and active link counts, and includes analytics, branding, and security features. It also exposes a REST API and MCP for programmatic access, supporting authenticated operations via API keys or OAuth 2.0.
+
+**Areas:** FileSharing · CloudStorage · API · MCP · SaaS
+
+## AnyFile on APIs.io
+
+Everything profiled for AnyFile is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useanyfile-com/](https://apis.io/providers/useanyfile-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [AnyFile Analytics API](https://apis.io/apis/useanyfile-com/useanyfile-com-analytics-api/) — The Analytics API from AnyFile — 1 operation(s) for analytics.
+- [AnyFile AnyFile REST API](https://apis.io/apis/useanyfile-com/useanyfile-com-anyfile-rest-api-api/) — The AnyFile REST API API from AnyFile — 1 operation(s) for anyfile rest api.
+- [AnyFile Files API](https://apis.io/apis/useanyfile-com/useanyfile-com-files-api/) — The Files API from AnyFile — 4 operation(s) for files.
+- [AnyFile Folders API](https://apis.io/apis/useanyfile-com/useanyfile-com-folders-api/) — The Folders API from AnyFile — 2 operation(s) for folders.
+- [AnyFile Requests API](https://apis.io/apis/useanyfile-com/useanyfile-com-requests-api/) — The Requests API from AnyFile — 3 operation(s) for requests.
+- [AnyFile Shares API](https://apis.io/apis/useanyfile-com/useanyfile-com-shares-api/) — The Shares API from AnyFile — 2 operation(s) for shares.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AnyFile Agentic Access](https://apis.io/agentic-access/useanyfile-com/useanyfile-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AggregateAnalytics](https://apis.io/schemas/useanyfile-com/useanyfile-com-aggregate-analytics/)
+- [File](https://apis.io/schemas/useanyfile-com/useanyfile-com-file/)
+- [FileRequest](https://apis.io/schemas/useanyfile-com/useanyfile-com-file-request/)
+- [Share](https://apis.io/schemas/useanyfile-com/useanyfile-com-share/)
+- [ShareAnalytics](https://apis.io/schemas/useanyfile-com/useanyfile-com-share-analytics/)
+- [Submission](https://apis.io/schemas/useanyfile-com/useanyfile-com-submission/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Useanyfile Com Context](https://apis.io/jsonld/useanyfile-com/useanyfile-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AnyFile API Rules](https://apis.io/rules/useanyfile-com/useanyfile-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AnyFile Authentication](https://apis.io/security/useanyfile-com/useanyfile-com-authentication/)
+- [AnyFile Domain Security](https://apis.io/security/useanyfile-com/useanyfile-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useanyfile.com/)
+- [Documentation](https://www.useanyfile.com/docs/api)
+- [Pricing](https://www.useanyfile.com/pricing)
+- [Support](https://www.useanyfile.com/support)
+- [Terms of service](https://www.useanyfile.com/terms)
+- [Privacy policy](https://www.useanyfile.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.9** — developing · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 56.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 44.7 |
+
+**Agent readiness 48.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useanyfile-com/](https://apis.io/providers/useanyfile-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AnyFile: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/useanyfile-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
